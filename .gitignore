@@ -1,0 +1,19 @@
+# Python bytecode (as pastas que apareceram)
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Arquivos de log e variáveis sensíveis
+.env
+*.log
+
+# Ignorar tudo dentro da pasta data
+data/*
+
+# Exceto o arquivo .gitkeep (opcional, para manter a pasta no Git)
+!data/.gitkeep
